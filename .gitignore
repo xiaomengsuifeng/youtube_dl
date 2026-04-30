@@ -1,0 +1,14 @@
+/target/
+/.idea/
+/downloads/
+/downloads-api2/
+/downloads-hq/
+/downloads-test/
+/downloads-test2/
+/app*.log
+/http*.log
+/tools/
+/.tmp-pip/
+/.venv-whisper/
+/tmp/ffmpeg-release-essentials.zip
+/tmp/run-local-whisper.cmd

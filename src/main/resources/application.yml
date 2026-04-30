@@ -1,0 +1,9 @@
+youtube:
+  downloader:
+    output-dir: downloads
+    yt-dlp-command: yt-dlp
+    ffmpeg-location:
+    proxy: ${YOUTUBE_PROXY:${HTTPS_PROXY:${HTTP_PROXY:}}}
+    timeout-seconds: 1200
+server:
+  port: 8081
